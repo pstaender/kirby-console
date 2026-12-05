@@ -23,7 +23,7 @@ class ReloadCommand extends Command
         return self::$defaultName;
     }
 
-    protected function configure()
+    protected function configure(): void
     {
         $this->setDescription('Reloads the kirby instance');
     }

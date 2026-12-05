@@ -18,7 +18,7 @@ class RestartCommand extends Command
         return $this;
     }
 
-    protected function configure()
+    protected function configure(): void
     {
         $this->setDescription(
             'Restarts the REPL, i.e. reloads all files (php etc)'
